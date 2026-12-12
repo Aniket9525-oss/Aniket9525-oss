@@ -1,37 +1,34 @@
-# Hey, I'm Aniket Shankar 👋
+<h1 align="center">Hi 👋, I'm Aniket Shankar</h1>
+<h3 align="center">Frontend Web Developer | B.Tech IT Student</h3>
 
-**Frontend Web Developer** · **B.Tech IT Student** · **Kolkata, India**
-
-I build responsive front-end web interfaces and practice problem-solving with Python and core computer science fundamentals. Focused on clean layout structure, readable code, and practical projects I can ship and iterate on.
-
-[LinkedIn](https://www.linkedin.com/in/aniket-shankar-89b24930a) · [GitHub](https://github.com/Aniket925-oss)
-
----
-
-## Current Focus
-
-| Area | What I'm Working On |
-| :--- | :--- |
-| **Front-End Web** | Responsive layouts, UI components, and interactive pages with HTML, CSS & JavaScript |
-| **Programming & CS** | Python, Data Structures, OOP, and software engineering basics |
-| **Shipping Work** | Publishing and refining live web projects through Git and GitHub |
+<p align="center">
+  Building clean, responsive web projects and sharpening my skills in Python & Data Structures.
+</p>
 
 ---
 
-## Featured Projects
-
-* **[Headphone Shopping Site](https://github.com/Aniket925-oss/headphone-shopping-site)** — Front-end shopping storefront concept built with HTML, CSS, and JavaScript.  
-  `Live Demo:` `[https://headphone-shopping-site.vercel.app/]`
-* **More Repositories** — Check out my [repositories](https://github.com/Aniket925-oss?tab=repositories) for ongoing web experiments and practice builds.
-
----
-
-## Tools & Stack
-
-`HTML5` · `CSS3` · `JavaScript` · `Python` · `Git` · `GitHub` · `VS Code`
+### 👨‍💻 About Me
+- 🎓 Currently pursuing **B.Tech in Information Technology**
+- 🌱 Learning **Python, Data Structures & Modern Web Development**
+- 💻 Building projects like **Headphone Shopping Site** & frontend clones
+- 📫 Reach me on **[LinkedIn](https://www.linkedin.com/in/aniket-shankar-89b24930a)**
 
 ---
 
-## Open To
+### 🛠️ Tech Stack & Tools
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+</p>
 
-Internships, entry-level front-end/software roles, and collaborative student or web projects.
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aniket9525-oss&show_icons=true&theme=tokyonight" alt="Aniket's GitHub stats" />
+</p>
